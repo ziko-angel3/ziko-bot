@@ -1,8 +1,0 @@
-{
-  "name": "angela-fca",
-  "version": "4.0.0",
-  "description": "Angela-FCA — Facebook Client Abstractions للـ ZIKO V1. إرسال الصور والفيديوهات والصوت من URL. Copyright © 2027 ANGELA.",
-  "main": "index.js",
-  "author": "ANGELA",
-  "license": "MIT"
-}

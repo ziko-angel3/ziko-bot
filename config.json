@@ -1,0 +1,18 @@
+{
+  "botName": "ANGELA | انجلا",
+  "prefix": "!",
+  "ownerIDs": ["100000000000000"],
+  "dashboardPort": 3000,
+  "dashboardPassword": "angela_admin_password",
+  "geminiApiKey": "YOUR_GEMINI_API_KEY",
+  "settings": {
+    "antiSpam": true,
+    "spamLimit": 5,
+    "spamWindowMs": 5000,
+    "welcomeMessage": true,
+    "leaveMessage": true,
+    "autoReply": true,
+    "selfListen": false
+  },
+  "disabledCommands": []
+}

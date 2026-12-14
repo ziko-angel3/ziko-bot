@@ -23,12 +23,16 @@ let botStats = {
 let loadedCommandsList = [];
 
 function startDashboard(commandsMap) {
-    loadedCommandsList = Array.from(commandsMap.values()).map(cmd => ({
-        name: cmd.name,
-        category: cmd.category,
-        description: cmd.description,
-        role: cmd.role
-    }));
+    const uniqueCommands = new Map();
+    for (const cmd of commandsMap.values()) {
+        uniqueCommands.set(cmd.name, {
+            name: cmd.name,
+            category: cmd.category,
+            description: cmd.description,
+            role: cmd.role
+        });
+    }
+    loadedCommandsList = Array.from(uniqueCommands.values());
 
     const config = fs.readJsonSync(configPath);
     const PORT = process.env.PORT || config.dashboardPort || 3000;

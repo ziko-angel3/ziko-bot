@@ -1,0 +1,40 @@
+{
+  "name": "angela-v1",
+  "version": "2.0.0",
+  "description": "ANGELA V1 — ZikoBot Engine | Copyright © 2027 ZIKO",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node Angela.js",
+    "postinstall": "node scripts/fix-esm.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.104.1",
+    "@dongdev/fca-unofficial": "^4.0.3",
+    "axios": "^1.16.1",
+    "body-parser": "^1.20.5",
+    "chalk": "^4.1.2",
+    "express": "^4.22.2",
+    "fs-extra": "^11.3.5",
+    "gradient-string": "^2.0.2",
+    "moment-timezone": "^0.5.48",
+    "socket.io": "^4.8.3",
+    "yt-search": "^2.13.1"
+  },
+  "overrides": {
+    "tar": "7.5.22"
+  },
+  "author": "ZIKO",
+  "license": "UNLICENSED",
+  "keywords": [
+    "facebook",
+    "messenger",
+    "bot",
+    "ANGELA",
+    "ZIKO",
+    "chatbot"
+  ]
+}

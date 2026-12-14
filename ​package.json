@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "ANGELA | انجلا - بوت ماسنجر متكامل بطابع ملائكي مهيب مع لوحة تحكم",
   "main": "index.js",
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "start": "node index.js"
   },

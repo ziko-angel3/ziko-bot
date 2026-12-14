@@ -1,0 +1,16 @@
+{
+  "name": "angela-messenger-bot",
+  "version": "1.0.0",
+  "description": "ANGELA | انجلا - بوت ماسنجر متكامل بطابع ملائكي مهيب مع لوحة تحكم",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@dongdev/fca-unofficial": "^1.3.14",
+    "axios": "^1.6.7",
+    "express": "^4.18.2",
+    "fs-extra": "^11.2.0",
+    "socket.io": "^4.7.4"
+  }
+}

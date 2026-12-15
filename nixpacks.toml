@@ -1,0 +1,3 @@
+# يضيف yt-dlp و ffmpeg إلى السيرفر (لأمر /song)
+[phases.setup]
+nixPkgs = ["...", "yt-dlp", "ffmpeg"]

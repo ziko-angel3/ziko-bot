@@ -24,9 +24,6 @@
     "socket.io": "^4.8.3",
     "yt-search": "^2.13.1"
   },
-  "overrides": {
-    "tar": "7.5.22"
-  },
   "author": "ZIKO",
   "license": "UNLICENSED",
   "keywords": [

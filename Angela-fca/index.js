@@ -21,7 +21,7 @@
  */
 "use strict";
 
-const loginFCA = require("@dongdev/fca-unofficial");
+const loginFCA = require("@xaviabot/fca-unofficial");
 const axios    = require("axios");
 const media    = require("./lib/media");
 

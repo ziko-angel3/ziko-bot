@@ -41,6 +41,18 @@ function loadCommands(dir) {
         commands.set(name, { config: { name, aliases: cmd.aliases||[], category: cmd.category||"other", role: 2, description: cmd.description||"" }, onStart: ctx => cmd.run(ctx) });
         console.log(`  \x1b[32m✅\x1b[0m /${name} (legacy)`);
         loaded++;
+      } else if (cmd?.name && typeof cmd.execute === "function") {
+        // صيغة بوتات أخرى: { name, aliases, role, execute({api,event,args}) }
+        const name = String(cmd.name).toLowerCase();
+        const wrapped = {
+          config: { name, aliases: cmd.aliases || [], category: cmd.category || "other", role: cmd.role ?? 2, description: cmd.description || "" },
+          onStart: ctx => cmd.execute({ ...ctx, api: ctx.api, event: ctx.event, args: ctx.args }),
+        };
+        if (typeof cmd.onEvent === "function") wrapped.onEvent = ctx => cmd.onEvent(ctx);
+        commands.set(name, wrapped);
+        for (const a of (cmd.aliases || [])) if (a) commands.set(String(a).toLowerCase(), wrapped);
+        console.log(`  \x1b[32m✅\x1b[0m /${name} (execute)`);
+        loaded++;
       } else {
         console.log(`  \x1b[33m⚠\x1b[0m ${file}: لا يوجد config.name`);
         failed++;
